@@ -12,8 +12,18 @@
 
 **PaletteWave** 是一个专为 **ColorOS 流体云（Fluid Cloud）** 打造的轻量级 **LSPosed / Vector（libxposed API 101/102）** 模块，将音乐播放时胶囊右侧原本固定的预设动效替换为类似 **iPhone 灵动岛** 的实时音频频谱与专辑封面着色效果。
 
+> [!IMPORTANT]
+> **兼容性与测试范围说明**：目前本模块**仅在作者自用机型与系统环境上完成实机验证**（**OPPO Find X9s Pro `PME110` · ColorOS 17.0.2 / Android 17 · Vector libxposed API 102**）。
+> 其他 OPPO / 一加 / 真我机型及 ColorOS 15 / 16 / 其他 17 小版本**尚未实测，需要自行测试**。如遇到未生效、样式异常、未捕获到音频或闪退等问题，欢迎直接提交 **[Issue](https://github.com/z3taXD/PaletteWave/issues/new/choose)** 反馈！
+
 - **纯 Kotlin 实现，零 `.so` 原生库**：Release APK 约 145 KB，无 ABI 兼容与热重载链接烦恼。
-- **已验证机型与系统**：OPPO Find X9s Pro（`PME110`）· ColorOS 17.0.2（Android 17 / SDK 37）· Vector（libxposed API 102）。
+
+### 已验证环境
+
+| 机型 | 系统版本 | `SystemUI` / `SystemUIPlugin` | 框架 | 验证结果 |
+| :--- | :--- | :--- | :--- | :--- |
+| OPPO Find X9s Pro (`PME110`) | ColorOS 17.0.2 (Android 17 / API 37) | `179902` / `17000002` | Vector (libxposed API 102) | ✅ 通过（`pcm-f32-priv` 48 kHz Float32） |
+| 其他 ColorOS 15 / 16 / 17 机型 | — | — | LSPosed / Vector (API 101/102) | 🧪 未实测，欢迎自测并反馈 Issue |
 
 ### 核心特性
 
@@ -32,16 +42,17 @@
 
 ### 安装与使用
 
-1. 前往 **Releases** 下载最新 APK 并安装（要求 **Android 13+** 且 LSPosed / Vector 支持 **libxposed API 101/102**，不支持仅含传统 API 93 的旧版框架）。
+1. 前往 **[Releases](https://github.com/z3taXD/PaletteWave/releases)** 下载最新 APK 并安装（要求 **Android 13+** 且 LSPosed / Vector 支持 **libxposed API 101/102**，不支持仅含传统 API 93 的旧版框架）。
 2. 打开 **LSPosed / Vector 管理器**，启用 **PaletteWave**（模块已启用 `staticScope=true`，会自动锁定 `com.android.systemui` 与 `system` 作用域）。
 3. 重启手机（或软重启系统界面）。
 4. 播放音乐并返回桌面即可看到实时频谱；点击桌面图标或从模块管理器进入设置页可实时调整风格、高度、采集模式与刷新率上限。
 
-### 排查与日志
+### 问题反馈与排查
 
-```bash
-adb logcat -s PaletteWave
-```
+如在其他机型或系统版本上遇到问题，请直接提交 **[Issue](https://github.com/z3taXD/PaletteWave/issues/new/choose)**，并尽量附上：
+1. 手机型号、ColorOS / Android 版本、LSPosed / Vector 版本；
+2. 打开 PaletteWave 设置页顶部显示的 `SystemUI` 与 `SystemUIPlugin` 版本号；
+3. 播放音乐时的日志输出（`adb logcat -s PaletteWave` 及模块管理器中的模块日志）。
 
 正常工作时会看到类似日志：
 
@@ -64,8 +75,11 @@ Spectrum live backend=pcm-f32-priv uid=10400
 
 **PaletteWave** is a lightweight **LSPosed / Vector (libxposed API 101/102)** module that replaces the canned music wave animation in **ColorOS Fluid Cloud** with a real-time, **iOS Dynamic Island-style** audio spectrum and blurred album-art shader.
 
+> [!IMPORTANT]
+> **Compatibility Notice**: This module has **only been tested on the author's own device and ROM** (**OPPO Find X9s Pro `PME110` · ColorOS 17.0.2 / Android 17 · Vector libxposed API 102**).
+> Other OPPO / OnePlus / realme devices and ColorOS versions are **untested — please test at your own discretion**, and feel free to open an **[Issue](https://github.com/z3taXD/PaletteWave/issues/new/choose)** with your device/OS info and `adb logcat -s PaletteWave` logs if you run into any problem!
+
 - **Pure Kotlin, zero native `.so` libraries** (~145 KB minified APK).
-- **Verified on**: OPPO Find X9s Pro (`PME110`), ColorOS 17.0.2 (Android 17 / SDK 37), Vector (libxposed API 102).
 
 ### Highlights
 
