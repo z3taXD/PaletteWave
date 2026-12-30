@@ -19,13 +19,14 @@ jobs:
           java-version: 21
       - uses: android-actions/setup-android@v3
       - name: Decode release keystore (if configured)
-        if: ${{ secrets.PALETTEWAVE_KEYSTORE_BASE64 != '' }}
         shell: bash
         env:
           KEYSTORE_B64: ${{ secrets.PALETTEWAVE_KEYSTORE_BASE64 }}
         run: |
-          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
-          echo "PALETTEWAVE_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            echo "PALETTEWAVE_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+          fi
       - name: Run tests & build APK
         env:
           PALETTEWAVE_KEYSTORE_PASSWORD: ${{ secrets.PALETTEWAVE_KEYSTORE_PASSWORD }}
