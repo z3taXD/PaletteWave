@@ -3,7 +3,7 @@
 [English](#english) | [简体中文](#简体中文)
 
 <p align="center">
-  <img src="docs/preview.png" alt="PaletteWave real-time Fluid Cloud spectrum preview" width="380" />
+  <img src="docs/demo.gif" alt="PaletteWave real-time Fluid Cloud spectrum demo" width="420" />
 </p>
 
 ---
