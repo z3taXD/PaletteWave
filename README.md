@@ -15,6 +15,8 @@
 > [!IMPORTANT]
 > **兼容性与测试范围说明**：目前本模块**仅在作者自用机型与系统环境上完成实机验证**（**OPPO Find X9s Pro `PME110` · ColorOS 17.0.2 / Android 17 · Vector libxposed API 102**）。
 > 其他 OPPO / 一加 / 真我机型及 ColorOS 15 / 16 / 其他 17 小版本**尚未实测，需要自行测试**。如遇到未生效、样式异常、未捕获到音频或闪退等问题，欢迎直接提交 **[Issue](https://github.com/z3taXD/PaletteWave/issues/new/choose)** 反馈！
+>
+> **非常欢迎大家提出任何使用反馈、体验意见与功能改进建议**（无论是外观样式、动效曲线、更多 ColorOS 版本适配还是新点子，都欢迎在 [Issues](https://github.com/z3taXD/PaletteWave/issues) 中交流或提交 PR）。
 
 - **纯 Kotlin 实现，零 `.so` 原生库**：Release APK 约 145 KB，无 ABI 兼容与热重载链接烦恼。
 
@@ -78,6 +80,8 @@ Spectrum live backend=pcm-f32-priv uid=10400
 > [!IMPORTANT]
 > **Compatibility Notice**: This module has **only been tested on the author's own device and ROM** (**OPPO Find X9s Pro `PME110` · ColorOS 17.0.2 / Android 17 · Vector libxposed API 102**).
 > Other OPPO / OnePlus / realme devices and ColorOS versions are **untested — please test at your own discretion**, and feel free to open an **[Issue](https://github.com/z3taXD/PaletteWave/issues/new/choose)** with your device/OS info and `adb logcat -s PaletteWave` logs if you run into any problem!
+>
+> **Feedback, suggestions, and improvement ideas are always welcome** — whether it's visual tuning, animation curves, broader ColorOS compatibility, or new features, feel free to share them in [Issues](https://github.com/z3taXD/PaletteWave/issues) or open a PR.
 
 - **Pure Kotlin, zero native `.so` libraries** (~145 KB minified APK).
 
