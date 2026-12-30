@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PaletteWave</string>
+    <string name="module_description">iOS-style real-time audio spectrum for ColorOS Fluid Cloud</string>
+    <string name="setup_instructions">Enable PaletteWave in LSPosed / Vector (scopes com.android.systemui and system apply automatically) and reboot. Changes below apply live without restarting System UI.</string>
+
+    <string name="section_status">Environment</string>
+    <string name="status_systemui">SystemUI: %1$s</string>
+    <string name="status_plugin">SystemUI Plugin: %1$s</string>
+    <string name="status_missing">Not installed</string>
+
+    <string name="section_appearance">Appearance</string>
+    <string name="style_ios">iOS Dynamic Island\nSix bars with continuous corners, dynamic thickening, and blurred album-art shader</string>
+    <string name="style_hybrid">Hybrid Gradient\niOS six-bar geometry with vibrant dominant album-art gradient</string>
+    <string name="style_coloros">ColorOS Native\nOriginal six-bar layout driven by real-time audio spectrum</string>
+    <string name="album_tint_title">Match album cover colors</string>
+    <string name="album_tint_hint">Tint Hybrid and ColorOS styles using the dominant cover color; disable for clean white bars</string>
+
+    <string name="section_audio">Audio Capture &amp; Dynamics</string>
+    <string name="capture_auto">Auto (48 kHz PCM loopback + Visualizer fallback)</string>
+    <string name="capture_pcm">48 kHz PCM Loopback only (UID-isolated, iOS DSP)</string>
+    <string name="capture_visualizer">Global Visualizer only (best compatibility for DRM apps)</string>
+
+    <string name="height_title">Spectrum Height</string>
+    <string name="percent_value">%1$d%%</string>
+
+    <string name="sensitivity_title">Sensitivity (Visualizer mode)</string>
+    <string name="sensitivity_value">%1$d%%</string>
+
+    <string name="fps_title">Refresh Rate Cap</string>
+    <string name="fps_value">%1$d FPS</string>
+
+    <string name="section_misc">Module</string>
+    <string name="enabled_title">Enable real-time spectrum</string>
+    <string name="enabled_hint">Turn off to immediately restore the stock ColorOS Fluid Cloud animation</string>
+    <string name="hide_launcher_title">Hide launcher icon</string>
+    <string name="hide_launcher_hint">Settings remain accessible from the LSPosed / Vector module list</string>
+</resources>

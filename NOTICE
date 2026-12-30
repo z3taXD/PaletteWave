@@ -1,0 +1,32 @@
+PaletteWave
+Copyright (C) 2026 z3taXD
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+See the LICENSE file for full terms.
+
+================================================================================
+Third-Party Attributions & Notices
+================================================================================
+
+1. HyperWave (https://github.com/leset0ng/hyperwave)
+   Copyright 2026 leset0ng
+   Licensed under the Apache License, Version 2.0 (Apache-2.0)
+   https://www.apache.org/licenses/LICENSE-2.0
+
+   PaletteWave adapts and builds upon the following concepts and data from
+   HyperWave (modified and ported to pure Kotlin for ColorOS Fluid Cloud):
+   - QuartzCore continuous-corner edge lookup table (ContinuousCorners.kt)
+   - BouncyBars cubic Hermite fallback trajectories (FallbackFrames.kt)
+   - Interruptible 80 ms / 900 ms geometry transition logic (GeometryTransition.kt)
+   - Thread-scoped 48 kHz Float32 privileged capture format hook (FullRateCaptureHooks.kt)
+   - Non-blocking audio recorder stop lifecycle (CaptureLifecycle.kt)
+   - Six-band 48 kHz Hann + FFT + polynomial DSP reference mapping and HSP
+     artwork brightness treatment (AppleDspAnalyzer.kt, ArtworkProcessor.kt)
+
+2. LarpOnePlus (https://github.com/mansur54321/LarpOnePlus)
+   Licensed under the GNU General Public License v3.0 (GPL-3.0)
+
+   PaletteWave references LarpOnePlus for:
+   - ColorOS 17 SystemUIPlugin CustomLottieView / OPlusPluginClassLoader discovery
+   - Six-band logarithmic Hann FFT fallback design for Android Visualizer(0)
+   - 36-bin hue-histogram dominant album-art color extraction

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PaletteWave</string>
+    <string name="module_description">为 ColorOS 流体云音乐胶囊提供 iOS 灵动岛风格的实时音频频谱</string>
+    <string name="setup_instructions">请在 LSPosed / Vector 中启用本模块（已配置静态作用域，自动应用系统界面与系统框架）并重启生效。下方设置均支持实时生效，无需重启系统界面。</string>
+
+    <string name="section_status">运行环境</string>
+    <string name="status_systemui">系统界面 (SystemUI)：%1$s</string>
+    <string name="status_plugin">流体云插件 (SystemUIPlugin)：%1$s</string>
+    <string name="status_missing">未检测到</string>
+
+    <string name="section_appearance">频谱外观</string>
+    <string name="style_ios">iOS 灵动岛风格\n6 柱连续圆角 + 随振幅动态加粗 + 专辑封面高斯模糊着色</string>
+    <string name="style_hybrid">混合渐变风格\niOS 6 柱动态几何 + 专辑主色竖向渐变</string>
+    <string name="style_coloros">ColorOS 原生风格\n保留原版流体云 6 柱位置，替换为真实实时音频频谱</string>
+    <string name="album_tint_title">跟随专辑封面取色</string>
+    <string name="album_tint_hint">开启后混合与原生风格将根据歌曲封面自动变色；关闭则保持纯白</string>
+
+    <string name="section_audio">音频采集与律动</string>
+    <string name="capture_auto">自动模式（优先 48kHz PCM 环回，受限时自动回退 Visualizer）</string>
+    <string name="capture_pcm">仅 48kHz PCM 环回（按播放器 UID 隔离，复刻 iOS DSP）</string>
+    <string name="capture_visualizer">仅全局混音 Visualizer（兼容禁止内录的播放器）</string>
+
+    <string name="height_title">频谱高度比例</string>
+    <string name="percent_value">%1$d%%</string>
+
+    <string name="sensitivity_title">灵敏度（Visualizer 回退模式）</string>
+    <string name="sensitivity_value">%1$d%%</string>
+
+    <string name="fps_title">最高刷新率</string>
+    <string name="fps_value">%1$d FPS</string>
+
+    <string name="section_misc">模块设置</string>
+    <string name="enabled_title">启用实时音频频谱</string>
+    <string name="enabled_hint">关闭后立即恢复 ColorOS 原生预制波纹动效</string>
+    <string name="hide_launcher_title">隐藏桌面图标</string>
+    <string name="hide_launcher_hint">隐藏后仍可从 LSPosed / Vector 模块列表进入本设置页</string>
+</resources>
